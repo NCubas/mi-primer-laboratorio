@@ -6,4 +6,4 @@
     <button id="saludar">Hacer clic</button>
     <p id="mensaje"></p>
   </div>
-`,document.querySelector(`#saludar`).addEventListener(`click`,()=>{document.querySelector(`#mensaje`).textContent=`¡Mi primera aplicación está funcionando! 🚀`});
+`,document.querySelector(`#saludar`).addEventListener(`click`,()=>{document.querySelector(`#mensaje`).textContent=`¡Mi primera aplicación está funcionando!  Soy un genio 🚀`});
